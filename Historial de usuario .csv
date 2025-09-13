@@ -1,0 +1,6 @@
+Lista;Título de la Tarjeta;Descripción
+Backlog;HU01 - Disponibilidad de Salones ;Como estudiante, quiero ver la disponibilidad de salones en tiempo real para planificar mis estudios sin perder tiempo.
+Backlog;HU02 - Reservar Salón   ;Como docente, quiero reservar un laboratorio desde mi celular para preparar mis clases prácticas.
+Backlog;HU03 -Restricción por Rol  ;Como administrador, quiero restringir el acceso a ciertos salones según el tipo de usuario para evitar mal uso.
+Backlog;HU04 - Notificaciones de Reserva     ;Como usuario, quiero recibir notificaciones cuando mi reserva sea confirmada o cancelada para organizar mi agenda.
+Backlog;HU05 - Integración con Calendario    ;Como administrador, quiero integrar el sistema con el calendario académico para evitar reservas en fechas bloqueadas.
