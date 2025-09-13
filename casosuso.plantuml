@@ -1,0 +1,42 @@
+@startuml casosreservas
+left to right direction
+actor "Estudiante" as est
+actor "Docente" as doc
+actor "Administrador de Salones" as admin
+actor "Sistema Calendario" as cal
+
+rectangle "Sistema de Reserva de Salones" {
+    usecase "identificacion (correo)" as UC1
+    usecase "Disponibilidad de salones" as UC2
+    usecase "Reservar salón" as UC3
+    usecase "Cancelar reserva" as UC4
+    usecase "Consultar reservas" as UC5
+    usecase "Gestionar salones y recursos" as UC6
+    usecase "Gestionar permisos por rol" as UC7
+    usecase "Recibir notificaciones" as UC8
+    usecase "Integrar calendario académico" as UC9
+    usecase "Lista de espera" as UC10
+}
+
+' Relaciones actor-uso
+est --> UC1
+doc --> UC1
+admin --> UC1
+
+doc --> UC2
+
+doc --> UC3
+doc --> UC4
+
+est --> UC5
+doc --> UC5
+
+admin --> UC2
+admin --> UC6
+admin --> UC7
+admin --> UC8
+
+cal --> UC9
+doc --> UC10
+
+@enduml

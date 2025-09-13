@@ -1,2 +1,57 @@
-@startuml casosreservas
-@enduml
+@startuml clasesReservasalones
+
+class Usuarios {
+    -id: int
+    -nombre: string 
+    -correocorporativo:string
+    +iniciarsesion(): booleran
+
+}
+
+
+
+class Administrador {
+    +integrar-sistema(menu: Menu,ites: List<item>,metodoPago:String ): Pedido
+
+}
+
+class Estudiante {
+    +dispo-salon(fecha: Date, hora: Time)
+
+class Docente {
+    +reservar-salon(fecha: Date, hora: Time, salon: String): booleran
+    +cancelar-reserva(idreserva: int): booleran
+    +consultar-reservas(): List<Reserva>
+    +lista-espera(salon: String): booleran
+
+}
+
+class Reserva {
+    -idreserva: int
+    -fecha: Date
+    -hora: Time
+    -salon: String
+    +crear-reserva(): booleran
+    +cancelar-reserva(): booleran
+
+}
+
+class Salon {
+    -idsalon: int
+    -capacidad: int
+    -recursos: List<String>
+    +ver-disponibilidad(fecha: Date, hora: Time): booleran
+    +agregar-recurso(recurso: String): void
+    +eliminar-recurso(recurso: String): void
+}
+class Notificacion {
+    -idnotificacion: int
+    -mensaje: String
+    +enviar-notificacion(usuario: Usuarios, mensaje: String): void
+}
+
+class Calendario{
+    +integrar-calendario(): void
+    +actualizar-calendario(): void
+}
+
