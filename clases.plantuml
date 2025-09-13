@@ -55,3 +55,4 @@ class Calendario{
     +actualizar-calendario(): void
 }
 
+@enduml
