@@ -17,6 +17,7 @@ class Administrador {
 
 class Estudiante {
     +dispo-salon(fecha: Date, hora: Time)
+}
 
 class Docente {
     +reservar-salon(fecha: Date, hora: Time, salon: String): booleran
